@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gosams Value Trading | Forex Academy & Algo Solutions</title>
+    <style>
+        :root {
+            --navy: #1c2e52;
+            --gold: #d4af37;
+            --light: #f8f9fa;
+            --dark: #0a1428;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            background-color: var(--light);
+            color: var(--navy);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--navy);
+            color: white;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid var(--gold);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-img {
+            height: 50px;
+            border-radius: 4px;
+        }
+
+        .brand-name {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: white;
+        }
+
+        .brand-name span {
+            color: var(--gold);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(10, 20, 40, 0.8), rgba(10, 20, 40, 0.8)), 
+                        url('https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 120px 10%;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; color: var(--gold); margin-bottom: 30px; }
+
+        .btn {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover { background: #f0c040; transform: translateY(-2px); }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 80px 10%;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--gold);
+            text-align: center;
+        }
+
+        .contact-box {
+            background: var(--dark);
+            color: white;
+            padding: 60px 10%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 4px;
+            border: 1px solid #333;
+            background: #1c2e52;
+            color: white;
+        }
+
+        footer {
+            background: #050a0f;
+            color: white;
+            text-align: center;
+            padding: 40px;
+            border-top: 1px solid #222;
+        }
+
+        .rc-text { color: #888; font-size: 0.8rem; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <img src="logo.png" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+            <div class="brand-name">GOSAMS VALUE <span>TRADING</span></div>
+        </div>
+        <nav>
+            <a href="#services" style="color:white; text-decoration:none; margin-left:20px;">Services</a>
+            <a href="#contact" style="color:white; text-decoration:none; margin-left:20px;">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Precision Trading. <br>Automated Profits.</h1>
+        <p>Gosams Value Trading: Leading Nigeria in Forex Education & Algorithmic Tech.</p>
+        <a href="#contact" class="btn">JOIN THE ACADEMY</a>
+    </section>
+
+    <div id="services" class="services">
+        <div class="card">
+            <h2 style="color: var(--navy);">Forex Academy</h2>
+            <p>Institutional grade mentorship and live trading sessions for serious traders.</p>
+        </div>
+        <div class="card">
+            <h2 style="color: var(--navy);">Expert Advisors</h2>
+            <p>Advanced MT4/MT5 robots coded for consistent execution and risk management.</p>
+        </div>
+    </div>
+
+    <section id="contact" class="contact-box">
+        <div>
+            <h2 style="color: var(--gold);">Get in Touch</h2>
+            <p>Direct Email: <strong>gosamsvaluenigerialtd@gmail.com</strong></p>
+            <p>Our team typically responds within 24 hours for bot inquiries and academy enrollments.</p>
+        </div>
+        <form action="mailto:gosamsvaluenigerialtd@gmail.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <textarea name="message" placeholder="Describe your trading needs..." rows="4"></textarea>
+            <button type="submit" class="btn" style="width:100%">SEND MESSAGE</button>
+        </form>
+    </section>
+
+    <footer>
+        <p><strong>Gosams Value Trading</strong></p>
+        <p>Trading Forex involves significant risk. Trade responsibly.</p>
+        <div class="rc-text">RC: 8827443 | Gosams Value Nigeria Ltd</div>
+    </footer>
+
+</body>
+</html>
